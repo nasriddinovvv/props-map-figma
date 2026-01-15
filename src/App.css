@@ -1,0 +1,11 @@
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 🔥 2 TA USTUN */
+  gap: 20px;
+}
